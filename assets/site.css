@@ -336,3 +336,15 @@ a.portfolio-card{display:block;}
 .portfolio-grid.more{grid-template-columns:repeat(2,1fr);}
 @media(max-width:768px){.featured-grid .portfolio-card.span-2{grid-column:auto;}}
 @media(max-width:480px){.portfolio-grid.more{grid-template-columns:1fr;}}
+
+/* FAQ (About page) | added Dec 2026 for the AI-Enhanced Content & Visibility add-on */
+.faq{background:var(--cream);}
+.faq-list{margin-top:32px;max-width:860px;border-top:0.5px solid var(--light-rule);}
+.faq-item{border-bottom:0.5px solid var(--light-rule);}
+.faq-item summary{list-style:none;cursor:pointer;padding:22px 40px 22px 0;position:relative;font-family:'Cormorant Garamond',serif;font-size:21px;font-weight:500;color:var(--charcoal);line-height:1.35;}
+.faq-item summary::-webkit-details-marker{display:none;}
+.faq-item summary::after{content:"+";position:absolute;right:4px;top:18px;font-family:'Jost',sans-serif;font-weight:300;font-size:24px;color:var(--gold);}
+.faq-item[open] summary::after{content:"\2013";}
+.faq-item summary:focus-visible{outline:1px solid var(--gold);outline-offset:4px;}
+.faq-item p{font-family:'Jost',sans-serif;font-size:15px;font-weight:300;line-height:1.8;color:var(--warm-gray);padding:0 40px 24px 0;max-width:720px;}
+@media(max-width:768px){.faq-item summary{font-size:19px;padding-right:32px;}.faq-item p{padding-right:0;}}
