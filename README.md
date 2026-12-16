@@ -1,9 +1,9 @@
 # Simpson & Gardner Website
 
-Client website for Simpson & Gardner Custom Home Builders, Decatur TX.
+Client website for Simpson & Gardner Custom Home Builders, Azle TX.
 Built and managed by Design Kings, LLC.
 
-**Live:** https://design-kings.github.io/simpson-gardner-website/
+**Live:** https://buildnorthtexas.com/
 
 ## Structure
 
@@ -51,6 +51,15 @@ Upload it to `assets/img/`, then reference it from a page as
 
 Click "Commits" at the top of the file list, find the change, open it and click "Revert".
 Every version of every file is recoverable, including deleted ones.
+
+## AI-Enhanced Content & Visibility
+
+Added Dec 2026 as part of the client's care plan add-on.
+
+- `llms.txt` at the root summarizes the business, pages and FAQ for AI assistants.
+- `robots.txt` explicitly allows AI search crawlers (GPTBot, ClaudeBot, PerplexityBot, Google-Extended and others).
+- About page has a visible FAQ section with matching `FAQPage` structured data. **If you edit an FAQ answer, edit it in three places: the visible text, the JSON-LD block in the page head, and `llms.txt`.**
+- Home and Contact carry `GeneralContractor` structured data (address, hours, service area, services). Keep name, address and phone identical to the Google Business Profile.
 
 ## Cache busting
 
